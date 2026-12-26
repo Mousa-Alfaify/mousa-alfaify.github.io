@@ -105,7 +105,7 @@ export function Nav() {
     <>
       <a
         href="#impact"
-        className="sr-only rounded-sm bg-accent px-4 py-2 text-paper focus:not-sr-only focus:fixed focus:start-4 focus:top-4 focus:z-[100]"
+        className="sr-only rounded-sm bg-accent-2 px-4 py-2 text-paper focus:not-sr-only focus:fixed focus:start-4 focus:top-4 focus:z-[100]"
       >
         {t(ui.skip)}
       </a>
@@ -166,14 +166,14 @@ export function Nav() {
               type="button"
               onClick={toggle}
               aria-label={t(ui.langSwitchLabel)}
-              className="rounded-full border border-line px-3 py-1.5 text-[0.75rem] font-medium text-ink-2 transition-colors duration-200 hover:border-accent hover:text-accent"
+              className="rounded-full border border-line px-3 py-1.5 text-[0.75rem] font-medium text-ink-2 transition-colors duration-200 hover:border-accent hover:text-accent-2"
             >
               <span className={lang === 'ar' ? 'u-lat' : ''}>{t(ui.langSwitch)}</span>
             </button>
 
             <a
               href="#contact"
-              className="hidden rounded-full bg-ink px-4 py-2 text-[0.78rem] font-medium text-paper transition-colors duration-200 hover:bg-accent-2 sm:inline-block"
+              className="hidden rounded-full bg-accent-2 px-4 py-2 text-[0.78rem] font-medium text-paper transition-colors duration-200 hover:bg-ink sm:inline-block"
             >
               {t(ui.ctaShort)}
             </a>
@@ -184,7 +184,7 @@ export function Nav() {
               onClick={() => setOpen(true)}
               aria-label={t(ui.menu)}
               aria-expanded={open}
-              className="flex h-9 w-9 items-center justify-center rounded-full border border-line text-ink transition-colors duration-200 hover:border-accent hover:text-accent md:hidden"
+              className="flex h-9 w-9 items-center justify-center rounded-full border border-line text-ink transition-colors duration-200 hover:border-accent hover:text-accent-2 md:hidden"
             >
               <svg width="16" height="10" viewBox="0 0 16 10" aria-hidden>
                 <path d="M0 1h16M0 9h11" stroke="currentColor" strokeWidth="1.5" />

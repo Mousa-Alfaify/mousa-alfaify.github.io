@@ -154,7 +154,7 @@ export function SystemField({ className = '' }: { className?: string }) {
         const x = a.x + (b.x - a.x) * p.t
         const y = a.y + (b.y - a.y) * p.t
         const fade = Math.sin(p.t * Math.PI)
-        ctx!.fillStyle = `rgba(47, 91, 119, ${(0.85 * fade).toFixed(3)})`
+        ctx!.fillStyle = `rgba(0, 117, 255, ${(0.85 * fade).toFixed(3)})`
         ctx!.beginPath()
         ctx!.arc(x, y, 2.1, 0, Math.PI * 2)
         ctx!.fill()

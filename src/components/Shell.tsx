@@ -32,7 +32,7 @@ export function Eyebrow({
   tone?: 'ink' | 'bark' | 'accent'
 }) {
   const color =
-    tone === 'bark' ? 'text-bark-ink-3' : tone === 'accent' ? 'text-accent' : 'text-ink-3'
+    tone === 'bark' ? 'text-bark-ink-3' : tone === 'accent' ? 'text-accent-2' : 'text-ink-3'
   return (
     <span className={`u-mono inline-flex items-center gap-2.5 ${color} ${className}`}>
       <span aria-hidden className="inline-block h-px w-6 bg-current opacity-50" />

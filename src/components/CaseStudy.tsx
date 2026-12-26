@@ -110,7 +110,7 @@ export function CaseStudy({
         {/* header bar stays put while the case scrolls under it */}
         <div className="sticky top-0 z-10 flex items-center justify-between gap-4 border-b border-line bg-paper/92 px-5 py-4 backdrop-blur-xl sm:px-8">
           <div className="flex min-w-0 items-center gap-3">
-            <span className="u-mono shrink-0 text-accent" dir="ltr">
+            <span className="u-mono shrink-0 text-accent-2" dir="ltr">
               {work?.index}
             </span>
             <span className="truncate text-[0.95rem] font-bold">{work && t(work.title)}</span>
@@ -164,7 +164,7 @@ export function CaseStudy({
                 <ul className="space-y-4">
                   {work.solution[lang].map((s, i) => (
                     <li key={i} className="flex gap-4">
-                      <span className="u-mono shrink-0 pt-1.5 text-accent" dir="ltr">
+                      <span className="u-mono shrink-0 pt-1.5 text-accent-2" dir="ltr">
                         {String(i + 1).padStart(2, '0')}
                       </span>
                       <span className="text-[1rem] leading-relaxed text-ink-2">{s}</span>
@@ -201,7 +201,7 @@ export function CaseStudy({
               >
                 <span>
                   <span className="u-mono text-ink-4">{t(ui.caseLabels.next)}</span>
-                  <span className="u-head mt-2 block text-[clamp(1.2rem,2.6vw,1.8rem)] transition-colors duration-300 group-hover:text-accent">
+                  <span className="u-head mt-2 block text-[clamp(1.2rem,2.6vw,1.8rem)] transition-colors duration-300 group-hover:text-accent-2">
                     {t(next.title)}
                   </span>
                 </span>

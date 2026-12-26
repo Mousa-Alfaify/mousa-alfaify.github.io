@@ -74,17 +74,27 @@ Each entry carries `{ ar, en }`, so adding or editing copy never means touching 
 ### Design tokens
 
 `src/styles/tokens.css` holds colour, type, spacing, radius, motion and z-index as CSS
-variables consumed through Tailwind v4's `@theme`. The palette is white plus one brand
-colour: `#192F3E`. That navy carries headings, buttons, icons, links, interactive and hover
-states, and the dark sections; everything between is a cool neutral grey derived from it.
-`--color-accent-2` (`#2F5B77`) is the hover step on light grounds, `--color-accent-3`
-(`#8CB9D4`) the legible step on dark ones.
+variables consumed through Tailwind v4's `@theme`. The palette is white, one brand blue
+and one deep navy. `#0075FF` is the brand: buttons, links, the mark's dot, diagram
+strokes, rules and focus rings. `#192F3E` carries body type and the dark sections, so the
+blue stays a signal rather than a wash; everything between is a cool neutral grey derived
+from that navy.
+
+`#0075FF` measures 4.21:1 on white — enough for shapes, icons, focus rings and type at
+24px or above, short of the 4.5:1 that small text needs. The blue is therefore split by
+role rather than bent out of shape:
+
+| token | value | contrast on white | used for |
+| --- | --- | --- | --- |
+| `--color-accent` | `#0075FF` | 4.21:1 | shapes, strokes, borders, dots, diagrams, focus |
+| `--color-accent-2` | `#0062DE` | 5.49:1 | any text under 24px, and fills carrying white text |
+| `--color-accent-3` | `#7FB6FF` | 6.61:1 on navy | the light step, for the dark sections |
 
 Every text/background pair in the palette meets WCAG 2.2 AA.
 
-The English display name is set in black — a single, deliberate exception, made at the
-owner's request. The Arabic name is supplied artwork (`public/img/name-ar-*.webp`) rather
-than live type, so it is placed as an image with the same responsive rules as any other.
+The English display name is set in the navy ink, matching the Arabic. The Arabic name is
+supplied artwork (`public/img/name-ar-*.webp`) rather than live type, so it is placed as an
+image with the same responsive rules as any other.
 
 ### Typography
 

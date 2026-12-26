@@ -37,7 +37,7 @@ export function Contact() {
         aria-hidden
         className="pointer-events-none absolute bottom-[-30%] start-[-10%] h-[70vw] max-h-[760px] w-[70vw] max-w-[760px] rounded-full blur-3xl"
         style={{
-          background: 'radial-gradient(circle, rgba(140,185,212,0.16), rgba(140,185,212,0) 68%)',
+          background: 'radial-gradient(circle, rgba(127,182,255,0.16), rgba(127,182,255,0) 68%)',
         }}
       />
       <Container className="relative z-[2] py-24 lg:py-36">

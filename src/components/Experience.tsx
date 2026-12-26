@@ -61,7 +61,7 @@ export function Experience() {
                         >
                           <span
                             className={`u-mono block transition-colors duration-300 ${
-                              on ? 'text-accent' : 'text-ink-4'
+                              on ? 'text-accent-2' : 'text-ink-4'
                             }`}
                             dir="ltr"
                           >
@@ -144,7 +144,7 @@ function RoleEntry({ role, first }: { role: (typeof roles)[number]; first: boole
         {t(role.period)}
       </p>
       <h3 className="u-head mt-3 text-[clamp(1.45rem,3vw,2.15rem)]">{t(role.title)}</h3>
-      <p className="mt-2 text-[0.98rem] font-medium text-accent">{t(role.org)}</p>
+      <p className="mt-2 text-[0.98rem] font-medium text-accent-2">{t(role.org)}</p>
       {role.unit && <p className="mt-1 text-[0.88rem] text-ink-3">{t(role.unit)}</p>}
 
       <p className="u-lede mt-7 max-w-[62ch] text-[1.02rem] text-ink-2">{t(role.context)}</p>
@@ -167,7 +167,7 @@ function RoleEntry({ role, first }: { role: (typeof roles)[number]; first: boole
           onClick={() => setOpen((o) => !o)}
           aria-expanded={open}
           aria-controls={panelId}
-          className="mt-6 flex w-full items-center justify-between gap-4 rounded-[var(--radius-sm)] border border-line px-4 py-3 text-start text-[0.88rem] font-medium text-ink-2 transition-colors hover:border-accent hover:text-accent"
+          className="mt-6 flex w-full items-center justify-between gap-4 rounded-[var(--radius-sm)] border border-line px-4 py-3 text-start text-[0.88rem] font-medium text-ink-2 transition-colors hover:border-accent hover:text-accent-2"
         >
           <span>{open ? t(ui.close) : t(ui.caseLabels.contribution)}</span>
           <svg

@@ -79,6 +79,8 @@ export function WorkVisual({ work, tall = false }: { work: Work; tall?: boolean 
 
 const MUT = 'var(--color-ink-4)'
 const ACC = 'var(--color-accent)'
+/* Diagram labels are small text, so they need the AA-safe step. */
+const ACC_T = 'var(--color-accent-2)'
 
 function Diagram({ kind }: { kind: Work['visual'] }) {
   switch (kind) {
@@ -114,7 +116,7 @@ function Diagram({ kind }: { kind: Work['visual'] }) {
           <circle cx="356" cy="136" r="4" fill={ACC} />
           <circle cx="46" cy="198" r="3" fill={MUT} />
           <text x="40" y="216" fontSize="9" fill={MUT} fontWeight="500">92%</text>
-          <text x="316" y="126" fontSize="10" fill={ACC} fontWeight="700">99.2%</text>
+          <text x="316" y="126" fontSize="10" fill={ACC_T} fontWeight="700">99.2%</text>
         </g>
       )
 
@@ -170,7 +172,7 @@ function Diagram({ kind }: { kind: Work['visual'] }) {
           <line x1="226" y1="132" x2="336" y2="132" stroke={MUT} strokeWidth="2" />
           <circle className="wv-pulse" cx="287" cy="158" r="4" fill={ACC} />
           <text x="34" y="212" fontSize="9" fill={MUT} fontWeight="500">500+ / day</text>
-          <text x="300" y="212" fontSize="10" fill={ACC} fontWeight="700">94%</text>
+          <text x="300" y="212" fontSize="10" fill={ACC_T} fontWeight="700">94%</text>
         </g>
       )
 

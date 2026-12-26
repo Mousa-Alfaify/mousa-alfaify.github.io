@@ -37,7 +37,7 @@ export function Credentials() {
                 style={{ ['--reveal-delay' as string]: `${i * 45}ms` }}
               >
                 <span
-                  className="u-lat text-[1.15rem] font-black tracking-tight text-ink transition-colors duration-300 group-hover:text-accent sm:text-[1.4rem]"
+                  className="u-lat text-[1.15rem] font-black tracking-tight text-ink transition-colors duration-300 group-hover:text-accent-2 sm:text-[1.4rem]"
                   dir="ltr"
                 >
                   {c.abbr}

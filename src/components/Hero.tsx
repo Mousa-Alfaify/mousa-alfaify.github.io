@@ -57,7 +57,7 @@ export function Hero() {
         className="pointer-events-none absolute -top-[22%] end-[-14%] -z-10 h-[62vw] max-h-[820px] w-[62vw] max-w-[820px] rounded-full opacity-70 blur-3xl"
         style={{
           background:
-            'radial-gradient(circle at 50% 50%, rgba(25,47,62,0.09), rgba(25,47,62,0) 68%)',
+            'radial-gradient(circle at 50% 50%, rgba(0,117,255,0.08), rgba(0,117,255,0) 68%)',
         }}
       />
 
@@ -234,7 +234,7 @@ export function Hero() {
           <div className="h-px w-full bg-line" />
           <a
             href="#impact"
-            className="group mt-3 inline-flex min-h-[24px] items-center gap-2.5 py-1 text-ink-3 transition-colors hover:text-accent"
+            className="group mt-3 inline-flex min-h-[24px] items-center gap-2.5 py-1 text-ink-3 transition-colors hover:text-accent-2"
           >
             <span className="u-mono">{t(ui.scroll)}</span>
             <span

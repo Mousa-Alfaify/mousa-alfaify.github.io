@@ -55,7 +55,7 @@ export function Wordmark({ onStructure }: { onStructure?: (on: boolean) => void 
       dir="ltr"
       className="group relative -m-2 flex items-baseline p-2 leading-none"
     >
-      <span className="text-[1.35rem] font-black tracking-[-0.06em] transition-colors duration-200 group-hover:text-accent">
+      <span className="text-[1.35rem] font-black tracking-[-0.06em] transition-colors duration-200 group-hover:text-accent-2">
         MO
       </span>
       <span

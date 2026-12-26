@@ -87,7 +87,7 @@ function WorkCard({
   const Meta = (
     <>
       <div className="flex items-center gap-3">
-        <span className="u-mono text-accent" dir="ltr">
+        <span className="u-mono text-accent-2" dir="ltr">
           {work.index}
         </span>
         <span aria-hidden className="h-px w-5 bg-line" />
@@ -134,7 +134,7 @@ function WorkCard({
   )
 
   const Open = (
-    <span className="mt-7 inline-flex items-center gap-2 text-[0.85rem] font-medium text-ink transition-colors duration-200 group-hover:text-accent">
+    <span className="mt-7 inline-flex items-center gap-2 text-[0.85rem] font-medium text-ink transition-colors duration-200 group-hover:text-accent-2">
       {t(ui.caseLabels.open)}
       <svg
         width="16"
