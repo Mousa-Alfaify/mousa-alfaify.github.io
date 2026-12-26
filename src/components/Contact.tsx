@@ -37,7 +37,7 @@ export function Contact() {
         aria-hidden
         className="pointer-events-none absolute bottom-[-30%] start-[-10%] h-[70vw] max-h-[760px] w-[70vw] max-w-[760px] rounded-full blur-3xl"
         style={{
-          background: 'radial-gradient(circle, rgba(127,182,255,0.16), rgba(127,182,255,0) 68%)',
+          background: 'radial-gradient(circle, rgba(255,255,255,0.18), rgba(255,255,255,0) 68%)',
         }}
       />
       <Container className="relative z-[2] py-24 lg:py-36">
@@ -67,7 +67,7 @@ export function Contact() {
           >
             <a
               href={`mailto:${identity.email}`}
-              className="group inline-flex items-center gap-4 rounded-full bg-paper px-7 py-4 text-ink transition-colors duration-300 hover:bg-accent-3 hover:text-bark-2"
+              className="group inline-flex items-center gap-4 rounded-full bg-paper px-7 py-4 text-ink transition-colors duration-300 hover:bg-accent-tint hover:text-bark-2"
             >
               <span className="u-lat text-[clamp(0.95rem,2vw,1.15rem)] font-bold">
                 {identity.email}

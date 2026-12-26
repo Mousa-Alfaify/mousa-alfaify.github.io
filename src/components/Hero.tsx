@@ -112,7 +112,7 @@ export function Hero() {
                     style={stagger(1)}
                   />
                 ) : (
-                  <span className="u-display block text-[clamp(3.4rem,13.5vw,10.5rem)] text-ink">
+                  <span className="u-display block text-[clamp(3.4rem,13.5vw,10.5rem)] text-accent">
                     <span className="hero-in block" style={stagger(1)} dir={dir}>
                       {t(identity.first)}
                     </span>
@@ -187,7 +187,7 @@ export function Hero() {
                   className="pointer-events-none absolute inset-0"
                   style={{
                     background:
-                      'linear-gradient(to top, rgba(17,33,44,0.34) 0%, rgba(17,33,44,0) 34%)',
+                      'linear-gradient(to top, rgba(0,117,255,0.34) 0%, rgba(0,117,255,0) 34%)',
                   }}
                 />
                 <div
@@ -195,7 +195,7 @@ export function Hero() {
                   className="pointer-events-none absolute inset-0 opacity-[0.13]"
                   style={{
                     backgroundImage:
-                      'linear-gradient(to right, rgba(242,246,248,0.7) 1px, transparent 1px), linear-gradient(to bottom, rgba(242,246,248,0.7) 1px, transparent 1px)',
+                      'linear-gradient(to right, rgba(255,255,255,0.7) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.7) 1px, transparent 1px)',
                     backgroundSize: '46px 46px',
                     maskImage:
                       'radial-gradient(120% 90% at 50% 100%, black 8%, transparent 62%)',

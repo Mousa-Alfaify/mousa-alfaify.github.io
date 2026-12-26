@@ -74,27 +74,37 @@ Each entry carries `{ ar, en }`, so adding or editing copy never means touching 
 ### Design tokens
 
 `src/styles/tokens.css` holds colour, type, spacing, radius, motion and z-index as CSS
-variables consumed through Tailwind v4's `@theme`. The palette is white, one brand blue
-and one deep navy. `#0075FF` is the brand: buttons, links, the mark's dot, diagram
-strokes, rules and focus rings. `#192F3E` carries body type and the dark sections, so the
-blue stays a signal rather than a wash; everything between is a cool neutral grey derived
-from that navy.
+variables consumed through Tailwind v4's `@theme`. The palette is one colour,
+`#0075FF`, and the white it sits on. Everything else is a step of that same blue:
+lighter steps become the surfaces and rules, deeper steps become the reading ink.
 
-`#0075FF` measures 4.21:1 on white — enough for shapes, icons, focus rings and type at
-24px or above, short of the 4.5:1 that small text needs. The blue is therefore split by
-role rather than bent out of shape:
+Reading at full saturation tires the eye, so the identity keeps the loud moments — the
+name, the mark, the buttons, the diagrams, the focus rings — and the quiet type steps
+down into the deep end of the same blue, where it stays legible for a long paragraph.
 
-| token | value | contrast on white | used for |
+| step | value | used for | contrast |
 | --- | --- | --- | --- |
-| `--color-accent` | `#0075FF` | 4.21:1 | shapes, strokes, borders, dots, diagrams, focus |
-| `--color-accent-2` | `#0062DE` | 5.49:1 | any text under 24px, and fills carrying white text |
-| `--color-accent-3` | `#7FB6FF` | 6.61:1 on navy | the light step, for the dark sections |
+| `blue-50` | `#F2F8FF` | alternating section grounds | — |
+| `blue-100` | `#E3F0FF` | surfaces, tints, hover on white buttons | — |
+| `blue-200` | `#BFDCFF` | hairlines on white; quiet type on the blue blocks | 4.88:1 on `blue-700` |
+| `blue-500` | **`#0075FF`** | the identity: the name, the mark, dots, diagrams, focus | — |
+| `blue-600` | `#0062DE` | small type, and fills that carry white text | 5.49:1 on white |
+| `blue-700` | `#0055BF` | the blue blocks | white 6.88:1 |
+| `blue-800` | `#0046A3` | headings | 8.73:1 on white |
+
+Body copy runs at `#0050B3` (7.51:1) and secondary copy at `#0062DE` (5.49:1), so the
+hierarchy is carried by depth within the one hue rather than by a second colour.
 
 Every text/background pair in the palette meets WCAG 2.2 AA.
 
-The English display name is set in the navy ink, matching the Arabic. The Arabic name is
-supplied artwork (`public/img/name-ar-*.webp`) rather than live type, so it is placed as an
-image with the same responsive rules as any other.
+The display name is the identity itself, `#0075FF`, in both editions. The Arabic name is
+supplied artwork (`public/img/name-ar-*.webp`) rather than live type; its shape lives in
+the alpha channel, so it is filled with the brand value directly.
+
+The portrait's studio backdrop was repainted to the brand blue, keeping the original
+lighting falloff as depth within the one colour. The entity marks in the logo wall are
+official government identities and are shown in their own colours — the single
+deliberate exception to the two-value palette.
 
 ### Typography
 

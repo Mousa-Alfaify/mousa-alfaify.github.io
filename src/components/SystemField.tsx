@@ -121,7 +121,7 @@ export function SystemField({ className = '' }: { className?: string }) {
           const d = Math.hypot(dx, dy)
           if (d > link) continue
           const alpha = (1 - d / link) * 0.2
-          ctx!.strokeStyle = `rgba(25, 47, 62, ${alpha.toFixed(3)})`
+          ctx!.strokeStyle = `rgba(0, 117, 255, ${alpha.toFixed(3)})`
           ctx!.beginPath()
           ctx!.moveTo(a.x, a.y)
           ctx!.lineTo(b.x, b.y)
@@ -163,7 +163,7 @@ export function SystemField({ className = '' }: { className?: string }) {
       // nodes
       for (const p of nodes) {
         const breathe = reduced ? 1 : 1 + Math.sin(now / 1400 + p.seed) * 0.16
-        ctx!.fillStyle = 'rgba(25, 47, 62, 0.38)'
+        ctx!.fillStyle = 'rgba(0, 117, 255, 0.38)'
         ctx!.beginPath()
         ctx!.arc(p.x, p.y, p.r * breathe, 0, Math.PI * 2)
         ctx!.fill()

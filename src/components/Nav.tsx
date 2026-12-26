@@ -247,7 +247,7 @@ export function Nav() {
           <a
             href={`mailto:${identity.email}`}
             onClick={close}
-            className="block rounded-[var(--radius-md)] bg-paper px-5 py-4 text-center font-medium text-ink transition-colors hover:bg-accent-3"
+            className="block rounded-[var(--radius-md)] bg-paper px-5 py-4 text-center font-medium text-ink transition-colors hover:bg-accent-tint"
           >
             {t(ui.cta)}
           </a>
