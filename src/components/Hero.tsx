@@ -166,6 +166,15 @@ export function Hero() {
               }}
             >
               <div className="relative overflow-hidden rounded-[var(--radius-lg)] bg-bark shadow-lg">
+                {/* the panel's own light, where the studio backdrop used to be */}
+                <div
+                  aria-hidden
+                  className="pointer-events-none absolute inset-0"
+                  style={{
+                    background:
+                      'radial-gradient(76% 56% at 50% 30%, rgba(0,117,255,0.95), rgba(0,117,255,0) 72%)',
+                  }}
+                />
                 <img
                   src="/img/portrait-900.webp"
                   srcSet="/img/portrait-600.webp 600w, /img/portrait-900.webp 900w, /img/portrait-1400.webp 1400w"
@@ -179,26 +188,17 @@ export function Hero() {
                   }
                   fetchPriority="high"
                   decoding="async"
-                  className="h-auto w-full"
-                />
-                {/* measurement overlay — the portrait read as an instrument */}
-                <div
-                  aria-hidden
-                  className="pointer-events-none absolute inset-0"
-                  style={{
-                    background:
-                      'linear-gradient(to top, rgba(0,117,255,0.34) 0%, rgba(0,117,255,0) 34%)',
-                  }}
+                  className="relative h-auto w-full"
                 />
                 <div
                   aria-hidden
-                  className="pointer-events-none absolute inset-0 opacity-[0.13]"
+                  className="pointer-events-none absolute inset-0 opacity-[0.16]"
                   style={{
                     backgroundImage:
                       'linear-gradient(to right, rgba(255,255,255,0.7) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.7) 1px, transparent 1px)',
                     backgroundSize: '46px 46px',
                     maskImage:
-                      'radial-gradient(120% 90% at 50% 100%, black 8%, transparent 62%)',
+                      'radial-gradient(135% 100% at 50% 50%, transparent 38%, black 78%)',
                   }}
                 />
               </div>
